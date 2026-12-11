@@ -1,0 +1,9 @@
+                  precision    recall  f1-score   support
+
+     Ceiling_fan       1.00      0.98      0.99       100
+        Led_tube       0.98      1.00      0.99        80
+laptop_charger_1       1.00      1.00      1.00        68
+
+        accuracy                           0.99       248
+       macro avg       0.99      0.99      0.99       248
+    weighted avg       0.99      0.99      0.99       248

@@ -1,0 +1,6 @@
+paho-mqtt>=1.6
+numpy
+pandas
+joblib
+scikit-learn>=1.8
+xgboost

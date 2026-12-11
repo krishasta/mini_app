@@ -1,0 +1,5 @@
+
+# Ignore large APK & build outputs
+*.apk
+app/build/
+app/.dart_tool/
